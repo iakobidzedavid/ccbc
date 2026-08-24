@@ -1,0 +1,2 @@
+# ccbc
+Workspace for CCBC
